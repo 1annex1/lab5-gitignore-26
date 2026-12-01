@@ -7,3 +7,9 @@
 .vscode/
 *.iml
 *.swp
+
+# Build / cache
+__pycache__/
+dist/
+build/
+*.egg-info/
