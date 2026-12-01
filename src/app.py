@@ -1,0 +1,1 @@
+﻿print("monorepo coursework helper")
