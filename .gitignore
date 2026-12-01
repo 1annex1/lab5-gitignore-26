@@ -1,3 +1,9 @@
 ﻿# Общие
 *.log
 .DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
