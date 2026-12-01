@@ -1,3 +1,10 @@
 ﻿# Общие
 *.log
 .DS_Store
+
+# Build / cache
+__pycache__/
+dist/
+build/
+*.egg-info/
+.idea/
